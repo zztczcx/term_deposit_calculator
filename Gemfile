@@ -6,4 +6,5 @@ ruby '>=3.2.0'
 
 gem 'dry-cli', '~> 1.0'
 gem 'dry-validation', '~> 1.10'
-gem 'rspec', '~> 3.12'
+gem 'minitest', '~> 5.18'
+gem 'rake', '~> 13.0'
